@@ -1,0 +1,41 @@
+###
+POST http://localhost:5000/adminApi/register
+Content-Type: application/json
+
+{
+    "email":"saipraneethkummari703@gmail.com"
+}
+
+###
+GET http://localhost:5000/adminApi/checkAdmin/saipraneethkummari703@gmail.com
+
+
+###
+POST http://localhost:5000/contestantApi/register
+Content-Type: application/json
+
+{
+    "email":"saipraneethkukunoor44@gmail.com",
+    "rollNo":"23071A6698",
+    "section":"B",
+    "branch":"Aiml"
+}
+
+###
+GET http://localhost:5000/adminApi/questions/67dc0cf3ecfbad46d92b1830
+
+###
+GET http://localhost:5000/contestantApi/checkContestant/23071A6697
+
+###
+POST http://localhost:5000/contestantApi/saveAnswer
+Content-Type: application/json
+
+{
+    "questionId":"67dc0ccfecfbad46d92b182e",
+    "rollNo":"23071A6697",
+    "answer":"10"
+}
+
+###
+POST http://localhost:5000/contestantApi/submit
